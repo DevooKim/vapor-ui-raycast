@@ -2,7 +2,7 @@
   "$schema": "https://www.raycast.com/schemas/extension.json",
   "name": "vapor-ui",
   "title": "vapor-ui",
-  "description": "vapor-ui documents",
+  "description": "vapor-ui documents handbook",
   "icon": "logo.png",
   "author": "DevooKim",
   "license": "MIT",
