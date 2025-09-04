@@ -2,15 +2,15 @@
   "$schema": "https://www.raycast.com/schemas/extension.json",
   "name": "vapor-ui",
   "title": "vapor-ui",
-  "description": "",
-  "icon": "extension-icon.png",
+  "description": "vapor-ui for Raycast. https://vapor-ui.goorm.io/",
+  "icon": "logo.png",
   "author": "devookim",
   "license": "MIT",
   "commands": [
     {
       "name": "tokens",
-      "title": "Tokens",
-      "subtitle": "Tokens",
+      "title": "Vapor Tokens",
+      "subtitle": "Vapor UI Tokens",
       "description": "Search Vapor UI Tokens",
       "mode": "view"
     }
